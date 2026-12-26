@@ -6,8 +6,9 @@ Class X **MIL Odia** first poetry chapter (**ପଦ୍ୟ: ବନ୍ଦେ ଉ�
 
 ## Direct Download
 
-- **[Download Full Video (720p MP4, 63.11 MB, 25:42) — GitHub Release](https://github.com/imroshanbarik/bande-utkala-janani-50-mcq-video/releases/download/v1.0.0/bande_utkala_janani_50_mcq_teacher.mp4)**
-- **[Download Directly from Repository (`raw`)](https://github.com/imroshanbarik/bande-utkala-janani-50-mcq-video/raw/main/bande_utkala_janani_50_mcq_teacher.mp4)**
+- **[Download Full Video (720p MP4, 63.11 MB, 25:42) — Direct Download](https://github.com/imroshanbarik/bande-utkala-janani-50-mcq-video/raw/main/bande_utkala_janani_50_mcq_teacher.mp4)**
+- **[Alternative CDN Download Link (`raw.githubusercontent.com`)](https://raw.githubusercontent.com/imroshanbarik/bande-utkala-janani-50-mcq-video/main/bande_utkala_janani_50_mcq_teacher.mp4)**
+- **[View on GitHub](https://github.com/imroshanbarik/bande-utkala-janani-50-mcq-video/blob/main/bande_utkala_janani_50_mcq_teacher.mp4)**
 - **[YouTube Chapter Timestamps](youtube_timestamps.md)**
 
 ## Video Details
